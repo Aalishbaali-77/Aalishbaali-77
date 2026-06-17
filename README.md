@@ -1,6 +1,6 @@
 # Hi there, I'm Alishba 👋
 
-**Software Engineer · Python & .NET Developer · Open to Opportunities**
+**Software Engineer · Python & Javascript · Open to Opportunities**
 
 Recent Software Engineering graduate from Iqra University (CGPA 3.16/4.0), based in Karachi, Pakistan.  
 I build real-world web projects, explore AI applications, and am actively looking for opportunities in **IT & Business Analysis**.
